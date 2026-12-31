@@ -1,19 +1,19 @@
 {
-  "checked_utc": "2026-12-29T21:52:04Z",
+  "checked_utc": "2026-12-31T00:04:12Z",
   "cbb": {
     "status": "updated",
     "notebook": "success",
-    "updated_utc": "2026-12-29T21:52:04Z",
-    "upcoming_rows": 73,
+    "updated_utc": "2026-12-31T00:04:12Z",
+    "upcoming_rows": 45,
     "leans": 20,
     "teams_rated": 368
   },
   "nfl": {
     "status": "updated",
     "notebook": "success",
-    "updated_utc": "2026-12-29T21:52:04Z",
+    "updated_utc": "2026-12-31T00:04:12Z",
     "upcoming_rows": 48,
-    "leans": 6,
+    "leans": 7,
     "teams_rated": 32
   }
 }
