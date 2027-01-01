@@ -1,369 +1,369 @@
 rank,team,conference,games,offense,defense,tempo,elo,net
-1,Illinois,Big Ten,13,41.4,23.5,70.4,2122.3,64.9
-2,Houston,Big 12,14,28.2,29.7,65.5,2085.1,57.9
+1,Illinois,Big Ten,13,41.4,23.5,70.5,2122.3,64.9
+2,Houston,Big 12,14,28.2,29.7,65.6,2085.1,57.9
 3,Duke,ACC,14,24.6,29.0,67.3,2102.8,53.6
 4,UCLA,Big Ten,14,28.4,23.6,67.6,2023.0,52.0
 5,Kansas,Big 12,14,24.8,27.0,69.9,2039.0,51.8
-6,Vanderbilt,SEC,14,26.4,24.6,69.4,2088.3,51.1
+6,Vanderbilt,SEC,14,26.4,24.6,69.5,2088.3,51.1
 7,Nebraska,Big Ten,14,26.4,23.9,68.3,2005.0,50.4
 8,Utah State,Pac-12,14,27.8,22.5,69.3,1876.5,50.3
 9,Arizona,Big 12,14,26.4,23.6,71.1,2130.3,50.0
-10,Michigan State,Big Ten,14,25.2,24.8,68.0,2057.5,50.0
-11,Texas,SEC,14,25.8,23.9,69.4,2053.5,49.8
-12,UConn,Big East,13,25.4,24.2,66.4,1979.8,49.6
+10,Michigan State,Big Ten,14,25.2,24.8,68.1,2057.5,50.0
+11,UConn,Big East,14,25.5,24.4,66.3,1993.2,49.8
+12,Texas,SEC,14,25.8,23.9,69.5,2053.5,49.8
 13,Miami,ACC,15,25.4,24.0,69.3,1978.0,49.5
 14,Florida,SEC,14,29.0,19.9,68.8,2048.0,49.0
 15,Iowa State,Big 12,14,18.2,30.6,68.4,1992.1,48.8
 16,Ole Miss,SEC,14,21.2,27.0,68.5,1988.7,48.2
-17,Virginia,ACC,14,23.4,24.1,67.2,2043.2,47.4
-18,Marquette,Big East,14,20.0,27.1,68.1,1910.7,47.2
+17,Gonzaga,Pac-12,13,23.7,23.8,70.3,1835.5,47.5
+18,Virginia,ACC,14,23.4,24.1,67.3,2043.2,47.4
 19,LSU,SEC,14,25.6,21.2,70.2,1986.8,46.8
-20,BYU,Big 12,14,24.3,22.5,70.2,1920.4,46.8
+20,BYU,Big 12,14,24.3,22.5,70.3,1920.4,46.8
 21,West Virginia,Big 12,14,24.3,22.3,65.8,2009.0,46.6
 22,Indiana,Big Ten,14,26.4,20.1,67.5,2028.0,46.5
 23,St. John's,Big East,15,21.4,24.9,70.4,1977.3,46.4
-24,Gonzaga,Pac-12,12,22.6,23.5,70.2,1826.5,46.1
+24,Marquette,Big East,15,20.1,25.9,68.3,1885.3,46.1
 25,Texas Tech,Big 12,13,16.7,28.5,66.9,1908.4,45.2
 26,Auburn,SEC,14,24.3,20.7,68.3,1886.9,45.0
 27,Baylor,Big 12,12,20.8,24.1,68.8,1882.1,44.9
 28,USC,Big Ten,15,19.6,24.1,70.3,1934.3,43.7
 29,Iowa,Big Ten,14,25.2,18.4,64.4,1912.9,43.6
-30,Oklahoma State,Big 12,14,21.3,21.8,71.6,1925.8,43.1
+30,Oklahoma State,Big 12,14,21.3,21.8,71.7,1925.8,43.1
 31,Texas A&M,SEC,14,21.9,21.0,72.7,1984.7,42.9
-32,Purdue,Big Ten,15,25.9,16.2,65.0,1963.1,42.1
+32,Purdue,Big Ten,15,25.9,16.2,65.1,1963.1,42.1
 33,Tennessee,SEC,14,16.4,25.7,66.6,1964.3,42.1
-34,Alabama,SEC,14,25.9,16.2,73.0,1946.2,42.0
+34,Alabama,SEC,14,25.9,16.2,73.1,1946.2,42.0
 35,Michigan,Big Ten,14,22.7,19.2,71.2,1953.1,41.9
 36,Cincinnati,Big 12,14,18.0,23.5,68.1,1995.5,41.5
-37,Louisville,ACC,14,21.4,19.5,69.3,1929.8,40.9
+37,Louisville,ACC,14,21.4,19.5,69.4,1929.8,40.9
 38,Arkansas,SEC,14,22.3,18.3,70.5,1948.4,40.6
-39,San Diego State,Pac-12,13,18.8,21.8,69.2,1817.1,40.6
-40,TCU,Big 12,14,21.8,18.5,69.4,1975.0,40.3
-41,NC State,ACC,15,26.9,13.1,67.5,1806.3,40.0
-42,Ohio State,Big Ten,15,25.2,14.6,68.0,1907.5,39.8
-43,Minnesota,Big Ten,14,20.5,18.5,65.6,1828.0,39.0
-44,Syracuse,ACC,14,17.3,21.2,68.8,1815.6,38.5
-45,DePaul,Big East,14,14.9,23.0,67.2,1843.7,37.9
-46,Pittsburgh,ACC,14,16.2,21.5,67.4,1921.4,37.6
-47,North Carolina,ACC,14,16.7,20.7,70.0,1882.1,37.4
-48,Georgia,SEC,14,20.3,16.8,70.0,1909.5,37.1
-49,Saint Mary's,WCC,16,26.1,10.9,67.5,1876.1,37.0
-50,Virginia Tech,ACC,15,20.9,16.0,67.9,1808.5,36.9
-51,Murray State,MVC,15,18.5,18.5,70.8,1858.0,36.9
-52,SMU,ACC,14,19.6,17.3,69.7,1862.5,36.9
-53,Creighton,Big East,14,17.7,19.0,69.6,1885.9,36.7
-54,Missouri,SEC,14,19.9,16.8,68.4,1798.6,36.7
-55,Kentucky,SEC,14,20.3,16.4,68.5,1953.2,36.7
+39,TCU,Big 12,14,21.8,18.5,69.4,1975.0,40.3
+40,NC State,ACC,15,26.9,13.1,67.6,1806.3,40.0
+41,Ohio State,Big Ten,15,25.2,14.6,68.1,1907.5,39.8
+42,San Diego State,Pac-12,14,18.6,20.5,69.2,1817.4,39.1
+43,Minnesota,Big Ten,14,20.5,18.5,65.7,1828.0,39.0
+44,Syracuse,ACC,14,17.3,21.2,68.9,1815.6,38.5
+45,DePaul,Big East,14,14.9,23.0,67.3,1843.7,37.9
+46,Creighton,Big East,15,18.9,18.9,69.8,1911.3,37.8
+47,Pittsburgh,ACC,14,16.2,21.5,67.5,1921.4,37.6
+48,North Carolina,ACC,14,16.7,20.7,70.0,1882.1,37.4
+49,Georgia,SEC,14,20.3,16.8,70.1,1909.5,37.1
+50,Saint Mary's,WCC,16,26.1,10.9,67.6,1876.1,37.0
+51,Virginia Tech,ACC,15,20.9,16.0,67.9,1808.5,36.9
+52,Murray State,MVC,15,18.5,18.5,70.9,1858.0,36.9
+53,SMU,ACC,14,19.6,17.3,69.8,1862.5,36.9
+54,Missouri,SEC,14,19.9,16.8,68.5,1798.6,36.7
+55,Kentucky,SEC,14,20.3,16.4,68.6,1953.2,36.7
 56,Florida State,ACC,15,21.6,14.8,70.2,1858.2,36.3
-57,Arizona State,Big 12,14,18.4,17.9,68.5,1888.1,36.3
-58,George Washington,A-10,15,19.1,17.0,69.4,1809.9,36.1
+57,Arizona State,Big 12,14,18.4,17.9,68.6,1888.1,36.3
+58,George Washington,A-10,15,19.1,17.0,69.5,1809.9,36.1
 59,Rutgers,Big Ten,13,20.9,15.1,69.1,1828.7,36.0
 60,Wake Forest,ACC,14,21.4,14.5,68.6,1810.7,35.9
 61,Seton Hall,Big East,15,10.4,25.2,67.0,1891.9,35.7
-62,Notre Dame,ACC,15,20.8,14.6,67.8,1846.3,35.4
-63,Mississippi State,SEC,14,18.0,16.8,69.4,1819.5,34.8
+62,Notre Dame,ACC,15,20.8,14.6,67.9,1846.3,35.4
+63,Mississippi State,SEC,14,18.0,16.8,69.5,1819.5,34.8
 64,High Point,Big South,16,15.7,18.8,70.8,1813.2,34.6
-65,Providence,Big East,15,12.5,22.1,70.3,1840.2,34.6
+65,Providence,Big East,15,12.5,22.1,70.4,1840.2,34.6
 66,Nevada,Mountain West,14,15.7,18.7,69.3,1861.0,34.4
 67,Wisconsin,Big Ten,14,13.5,20.9,68.0,1870.7,34.4
 68,New Mexico,Mountain West,14,19.5,14.9,70.7,1817.0,34.4
-69,Saint Louis,A-10,15,20.2,14.0,70.9,1737.2,34.3
+69,Saint Louis,A-10,15,20.2,14.0,71.0,1737.2,34.3
 70,UCF,Big 12,14,20.9,13.3,69.8,1825.1,34.2
 71,Xavier,Big East,15,13.2,20.7,71.3,1819.5,33.9
 72,Grand Canyon,Mountain West,14,17.8,16.0,70.1,1837.9,33.8
-73,South Carolina,SEC,14,17.6,16.1,66.8,1860.5,33.7
-74,Wichita State,American,14,18.5,14.9,69.4,1794.2,33.4
-75,Santa Clara,WCC,16,19.8,13.4,70.9,1788.7,33.2
-76,VCU,A-10,14,20.2,12.6,68.4,1783.1,32.8
+73,South Carolina,SEC,14,17.6,16.1,66.9,1860.5,33.7
+74,Santa Clara,WCC,16,19.8,13.4,70.9,1788.7,33.2
+75,Wichita State,American,15,19.0,13.9,69.3,1799.0,32.9
+76,VCU,A-10,14,20.2,12.6,68.5,1783.1,32.8
 77,Villanova,Big East,14,13.0,19.8,67.9,1895.3,32.8
-78,Tulsa,American,15,16.7,15.5,68.7,1728.0,32.2
+78,Tulsa,American,15,16.7,15.5,68.8,1728.0,32.2
 79,California,ACC,15,16.4,15.7,69.3,1801.2,32.1
 80,Colorado,Big 12,14,18.0,14.1,68.3,1784.2,32.1
 81,Memphis,American,14,17.0,15.0,71.5,1713.2,32.0
-82,Boise State,Pac-12,15,18.8,13.2,69.7,1700.5,31.9
+82,Boise State,Pac-12,15,18.8,13.2,69.8,1700.5,31.9
 83,Oregon State,Pac-12,16,21.2,10.4,68.9,1733.3,31.6
 84,Oregon,Big Ten,14,19.6,11.8,68.3,1766.1,31.5
-85,Texas State,Pac-12,16,17.3,14.0,67.5,1711.6,31.4
-86,Butler,Big East,14,17.4,13.9,69.5,1716.6,31.3
-87,Davidson,A-10,15,12.1,19.1,66.3,1818.2,31.2
+85,Texas State,Pac-12,16,17.3,14.0,67.6,1711.6,31.4
+86,Davidson,A-10,15,12.1,19.1,66.3,1818.2,31.2
+87,Butler,Big East,15,17.2,13.9,69.3,1703.2,31.0
 88,George Mason,A-10,15,12.5,18.4,66.0,1763.8,30.9
-89,Maryland,Big Ten,14,15.8,14.8,67.7,1727.6,30.6
+89,Maryland,Big Ten,14,15.8,14.8,67.8,1727.6,30.6
 90,Wyoming,Mountain West,14,15.6,14.6,66.9,1724.8,30.2
-91,Stanford,ACC,15,10.8,19.1,66.7,1790.7,29.8
+91,Stanford,ACC,15,10.8,19.1,66.8,1790.7,29.8
 92,Akron,MAC,13,15.8,13.9,69.5,1721.9,29.7
-93,Seattle U,WCC,15,8.8,20.8,69.1,1759.3,29.6
-94,Illinois State,MVC,15,18.5,11.1,66.9,1716.3,29.5
+93,Seattle U,WCC,15,8.8,20.8,69.2,1759.3,29.6
+94,Illinois State,MVC,15,18.5,11.1,67.0,1716.3,29.5
 95,Georgetown,Big East,15,20.9,8.7,68.2,1796.2,29.5
-96,Boston College,ACC,14,13.8,15.3,66.0,1742.1,29.1
+96,Boston College,ACC,14,13.8,15.3,66.1,1742.1,29.1
 97,South Florida,American,15,18.9,9.8,71.2,1742.5,28.7
-98,UC Santa Barbara,Big West,12,13.3,15.1,67.1,1653.0,28.4
-99,Oklahoma,SEC,14,13.3,15.1,67.3,1833.1,28.3
-100,Washington,Big Ten,14,15.6,12.3,67.9,1763.3,27.9
-101,Wright State,Horizon,15,16.3,11.6,68.7,1640.1,27.9
-102,Clemson,ACC,15,11.5,16.2,65.9,1764.0,27.8
-103,UNC Wilmington,CAA,15,15.2,11.9,68.9,1759.3,27.1
-104,Colorado State,Pac-12,15,17.2,9.3,67.5,1683.9,26.5
+98,Oklahoma,SEC,14,13.3,15.1,67.4,1833.1,28.3
+99,UC Santa Barbara,Big West,13,12.4,15.5,67.0,1674.1,27.9
+100,Washington,Big Ten,14,15.6,12.3,68.0,1763.3,27.9
+101,Wright State,Horizon,15,16.3,11.6,68.8,1640.1,27.9
+102,Clemson,ACC,15,11.5,16.2,66.0,1764.0,27.8
+103,UNC Wilmington,CAA,15,15.2,11.9,69.0,1759.3,27.1
+104,Colorado State,Pac-12,15,17.2,9.3,67.6,1683.9,26.5
 105,Liberty,CUSA,14,19.5,6.7,66.7,1642.6,26.1
-106,UC Irvine,Big West,13,7.6,18.5,70.7,1745.7,26.1
+106,UC Irvine,Big West,14,6.5,19.5,70.5,1756.5,26.0
 107,Kansas State,Big 12,14,12.2,13.4,70.3,1739.7,25.7
 108,Saint Joseph's,A-10,14,6.5,19.2,69.3,1783.3,25.6
-109,James Madison,Sun Belt,15,15.3,10.1,67.4,1651.8,25.4
+109,James Madison,Sun Belt,16,16.5,8.8,67.3,1664.5,25.3
 110,St. Bonaventure,A-10,15,12.3,13.0,67.4,1691.5,25.2
-111,Tennessee Tech,SoCon,16,17.1,8.0,71.8,1680.5,25.1
-112,Dayton,A-10,15,12.7,12.3,67.7,1692.5,25.0
-113,Montana State,Big Sky,13,14.2,10.7,67.2,1548.3,24.9
-114,Charlotte,American,14,15.9,9.0,66.2,1750.2,24.9
-115,Portland State,Big Sky,14,10.7,13.8,70.6,1590.9,24.5
-116,Penn State,Big Ten,14,13.3,11.1,68.5,1705.5,24.4
-117,Kennesaw State,CUSA,12,7.1,16.7,71.6,1675.2,23.8
-118,Western Kentucky,CUSA,14,9.5,14.0,70.9,1671.0,23.6
-119,North Texas,American,14,6.6,16.7,67.6,1614.4,23.3
-120,Fordham,A-10,15,10.3,12.8,67.9,1724.5,23.1
+111,Montana State,Big Sky,14,14.0,11.1,67.4,1568.5,25.1
+112,Tennessee Tech,SoCon,16,17.1,8.0,71.8,1680.5,25.1
+113,Dayton,A-10,15,12.7,12.3,67.7,1692.5,25.0
+114,Penn State,Big Ten,14,13.3,11.1,68.5,1705.5,24.4
+115,Portland State,Big Sky,15,10.3,14.0,70.8,1570.6,24.3
+116,Charlotte,American,15,15.7,8.4,66.2,1719.7,24.2
+117,Western Kentucky,CUSA,15,9.2,14.8,70.8,1694.5,24.0
+118,North Texas,American,15,7.6,16.2,67.6,1609.6,23.8
+119,Kennesaw State,CUSA,13,6.2,17.1,71.5,1651.7,23.3
+120,Fordham,A-10,15,10.3,12.8,68.0,1724.5,23.1
 121,UNLV,Mountain West,14,11.3,11.6,69.8,1681.6,22.9
 122,San Francisco,WCC,16,7.8,15.0,67.2,1652.5,22.7
-123,Southern Illinois,MVC,14,11.3,11.4,69.1,1593.7,22.7
+123,Southern Illinois,MVC,14,11.3,11.4,69.2,1593.7,22.7
 124,Rhode Island,A-10,14,12.3,10.3,67.7,1673.6,22.6
-125,Richmond,A-10,15,15.7,6.6,68.9,1585.8,22.2
+125,Richmond,A-10,15,15.7,6.6,69.0,1585.8,22.2
 126,Miami (OH),MAC,13,13.5,8.7,70.0,1736.0,22.2
 127,McNeese,Southland,13,16.3,5.6,67.2,1712.4,22.0
 128,UIC,MVC,15,9.2,12.7,68.1,1665.8,21.9
 129,Valparaiso,MVC,14,9.9,11.9,69.4,1614.9,21.8
-130,Furman,SoCon,16,15.4,6.4,68.6,1658.0,21.8
-131,Temple,American,15,14.7,7.0,67.2,1627.8,21.7
-132,Pacific,WCC,16,8.3,13.3,66.4,1652.4,21.6
-133,Arkansas State,Sun Belt,15,11.2,10.3,73.1,1637.2,21.5
-134,Kent State,MAC,13,7.8,13.5,69.5,1679.3,21.4
-135,St. Thomas-Minnesota,Summit,17,15.9,5.4,68.4,1575.7,21.3
-136,Stony Brook,CAA,15,9.3,11.9,66.9,1575.7,21.1
-137,Loyola Chicago,A-10,14,6.0,14.9,68.3,1636.9,20.9
-138,Northwestern,Big Ten,14,10.4,10.3,66.2,1697.4,20.7
-139,Belmont,MVC,15,7.2,13.5,68.5,1623.7,20.7
-140,Charleston,CAA,14,13.4,7.2,70.8,1569.0,20.6
-141,App State,Sun Belt,15,7.8,12.5,65.5,1565.4,20.3
+130,Furman,SoCon,16,15.4,6.4,68.7,1658.0,21.8
+131,Temple,American,15,14.7,7.0,67.3,1627.8,21.7
+132,Charleston,CAA,15,14.5,7.1,70.8,1588.7,21.6
+133,Arkansas State,Sun Belt,16,12.5,9.1,73.1,1624.5,21.6
+134,Pacific,WCC,16,8.3,13.3,66.4,1652.4,21.6
+135,Kent State,MAC,13,7.8,13.5,69.6,1679.3,21.4
+136,St. Thomas-Minnesota,Summit,17,15.9,5.4,68.4,1575.7,21.3
+137,Stony Brook,CAA,15,9.3,11.9,66.9,1575.7,21.1
+138,Loyola Chicago,A-10,14,6.0,14.9,68.3,1636.9,20.9
+139,Northwestern,Big Ten,14,10.4,10.3,66.2,1697.4,20.7
+140,Belmont,MVC,15,7.2,13.5,68.5,1623.7,20.7
+141,App State,Sun Belt,15,7.8,12.5,65.6,1565.4,20.3
 142,San Diego,WCC,14,10.8,9.5,68.2,1660.9,20.3
 143,Eastern Michigan,MAC,13,5.0,15.2,67.7,1510.7,20.3
-144,Central Arkansas,UAC,16,11.3,8.9,70.0,1643.3,20.1
-145,Sam Houston,CUSA,14,8.8,11.2,70.3,1680.3,20.0
-146,Stephen F. Austin,Southland,14,11.7,8.3,68.4,1583.5,20.0
-147,Marshall,Sun Belt,14,7.7,12.2,70.7,1540.7,20.0
-148,Ohio,MAC,13,13.9,5.7,69.9,1615.8,19.6
-149,Drake,MVC,15,10.3,9.2,66.9,1577.8,19.5
-150,Pepperdine,WCC,16,13.1,6.2,68.5,1599.6,19.2
-151,Cal State Fullerton,Big West,12,9.6,9.4,72.2,1638.2,19.1
-152,UT Martin,OVC,17,9.1,10.0,68.6,1541.2,19.1
-153,Columbia,Ivy,15,11.4,7.2,68.6,1589.4,18.6
-154,Yale,Ivy,15,7.7,10.7,66.9,1557.3,18.4
-155,Western Michigan,MAC,13,7.1,11.2,68.5,1549.1,18.3
-156,Florida International,CUSA,13,8.9,9.2,72.1,1616.9,18.1
-157,Hawai'i,Mountain West,12,4.9,13.1,69.2,1648.1,18.0
-158,Georgia Tech,ACC,15,9.8,8.2,70.4,1606.5,18.0
-159,Middle Tennessee,CUSA,14,10.0,7.9,68.4,1608.1,18.0
-160,Tennessee State,OVC,11,5.3,12.7,71.9,1549.9,18.0
-161,Colgate,Patriot,15,8.4,9.5,67.4,1568.3,17.9
-162,Louisiana Tech,Sun Belt,15,2.1,15.7,66.6,1611.5,17.8
-163,South Dakota State,Summit,16,9.5,8.3,67.9,1568.2,17.8
-164,Old Dominion,Sun Belt,16,8.7,9.0,67.4,1614.1,17.7
-165,UTEP,Mountain West,13,6.7,10.9,67.9,1614.9,17.6
-166,Lamar,Southland,14,11.3,6.3,70.4,1471.5,17.6
-167,San José State,Mountain West,14,11.5,6.1,67.7,1646.4,17.6
+144,Central Arkansas,UAC,16,11.2,8.9,70.0,1643.3,20.1
+145,Stephen F. Austin,Southland,14,11.7,8.3,68.5,1583.5,20.0
+146,Ohio,MAC,13,13.9,5.7,69.9,1615.8,19.6
+147,Drake,MVC,15,10.3,9.2,66.9,1577.8,19.5
+148,Pepperdine,WCC,16,13.1,6.2,68.6,1599.6,19.2
+149,Florida International,CUSA,14,9.7,9.4,72.1,1643.7,19.1
+150,Marshall,Sun Belt,15,7.9,11.2,70.5,1517.3,19.1
+151,UT Martin,OVC,17,9.1,10.0,68.6,1541.2,19.1
+152,Louisiana Tech,Sun Belt,16,3.5,15.4,66.7,1648.2,18.9
+153,Sam Houston,CUSA,15,8.0,10.8,70.5,1633.1,18.8
+154,Columbia,Ivy,15,11.4,7.2,68.7,1589.4,18.6
+155,Tennessee State,OVC,12,5.5,12.9,72.0,1566.5,18.4
+156,Yale,Ivy,15,7.7,10.7,67.0,1557.3,18.4
+157,Western Michigan,MAC,13,7.1,11.2,68.5,1549.1,18.3
+158,Hawai'i,Mountain West,12,4.9,13.1,69.2,1648.1,18.0
+159,Georgia Tech,ACC,15,9.8,8.2,70.4,1606.5,18.0
+160,Colgate,Patriot,15,8.4,9.5,67.5,1568.3,17.9
+161,Middle Tennessee,CUSA,15,9.4,8.5,68.2,1599.2,17.9
+162,South Dakota State,Summit,16,9.5,8.3,67.9,1568.2,17.8
+163,Old Dominion,Sun Belt,16,8.7,9.0,67.5,1614.1,17.7
+164,UTEP,Mountain West,13,6.7,10.9,68.0,1614.9,17.6
+165,Lamar,Southland,14,11.3,6.3,70.5,1471.5,17.6
+166,San José State,Mountain West,14,11.5,6.1,67.7,1646.4,17.6
+167,Cal State Fullerton,Big West,13,9.0,8.5,72.6,1590.6,17.5
 168,Siena,Metro,15,13.1,4.3,70.6,1650.3,17.4
-169,William & Mary,CAA,15,11.2,6.3,72.0,1645.2,17.4
-170,Western Carolina,SoCon,15,9.4,7.9,68.6,1532.8,17.3
-171,Massachusetts,MAC,13,3.4,13.8,70.5,1521.2,17.2
-172,New Mexico State,CUSA,13,5.4,11.6,68.5,1525.5,16.9
-173,Utah,Big 12,14,6.8,10.2,68.2,1623.3,16.9
-174,Delaware,CUSA,14,4.6,12.3,68.3,1575.0,16.9
-175,Washington State,Pac-12,16,9.6,7.3,68.5,1539.2,16.9
-176,Towson,CAA,14,1.0,15.6,66.5,1598.3,16.6
-177,Pennsylvania,Ivy,15,8.1,8.6,70.4,1655.3,16.6
-178,Chattanooga,SoCon,15,10.5,5.9,68.2,1443.4,16.3
-179,Oral Roberts,Summit,14,7.2,9.0,68.8,1485.3,16.2
-180,Northern Iowa,MVC,15,7.9,8.0,66.9,1625.7,15.9
-181,Florida Atlantic,American,14,9.9,5.9,70.3,1567.0,15.8
-182,Utah Valley,Big West,12,4.0,11.8,70.5,1564.3,15.8
-183,Toledo,MAC,13,6.3,9.5,69.1,1550.8,15.8
-184,UAB,American,15,11.0,4.7,69.2,1544.5,15.7
-185,Princeton,Ivy,15,6.1,9.5,67.4,1516.7,15.7
-186,Idaho,Big Sky,14,9.2,6.4,68.4,1479.7,15.6
-187,Loyola Marymount,WCC,16,5.8,9.8,68.0,1542.3,15.5
-188,Boston University,Patriot,14,9.7,5.8,66.9,1590.8,15.5
-189,Jacksonville State,CUSA,14,11.2,4.1,66.6,1529.8,15.4
-190,Northern Illinois,Horizon,15,11.5,3.8,67.1,1555.9,15.3
-191,UT Rio Grande Valley,Southland,14,4.2,11.0,68.4,1527.2,15.2
-192,Bowling Green,MAC,13,10.8,4.4,69.4,1508.6,15.2
-193,Buffalo,MAC,13,5.0,10.1,68.5,1467.3,15.1
-194,Rice,American,15,7.6,7.4,69.3,1590.8,15.0
-195,Cal State Northridge,Big West,12,7.6,7.4,73.9,1591.7,15.0
+169,William & Mary,CAA,15,11.2,6.3,72.1,1645.2,17.4
+170,Western Carolina,SoCon,15,9.4,7.9,68.7,1532.8,17.3
+171,Massachusetts,MAC,13,3.4,13.8,70.6,1521.2,17.2
+172,Utah,Big 12,14,6.8,10.2,68.2,1623.3,16.9
+173,Delaware,CUSA,14,4.6,12.3,68.3,1575.0,16.9
+174,Washington State,Pac-12,16,9.6,7.3,68.6,1539.2,16.9
+175,Towson,CAA,14,1.0,15.6,66.6,1598.3,16.6
+176,Pennsylvania,Ivy,15,8.1,8.6,70.4,1655.3,16.6
+177,Utah Valley,Big West,13,4.3,12.3,70.5,1583.5,16.6
+178,Florida Atlantic,American,15,10.5,6.0,70.3,1597.6,16.5
+179,Idaho,Big Sky,15,9.7,6.7,68.6,1513.8,16.4
+180,Chattanooga,SoCon,15,10.5,5.9,68.2,1443.4,16.3
+181,Oral Roberts,Summit,14,7.2,9.0,68.8,1485.3,16.2
+182,New Mexico State,CUSA,14,5.2,10.8,68.4,1498.7,16.0
+183,Northern Iowa,MVC,15,7.9,8.0,66.9,1625.7,15.9
+184,Cal State Northridge,Big West,13,7.9,8.0,73.8,1613.5,15.9
+185,Toledo,MAC,13,6.3,9.5,69.1,1550.8,15.8
+186,UAB,American,15,11.0,4.7,69.3,1544.5,15.7
+187,Princeton,Ivy,15,6.1,9.5,67.5,1516.7,15.7
+188,Loyola Marymount,WCC,16,5.8,9.8,68.0,1542.3,15.5
+189,Boston University,Patriot,14,9.7,5.8,67.0,1590.8,15.5
+190,Jacksonville State,CUSA,15,10.7,4.7,66.5,1538.6,15.4
+191,Northern Illinois,Horizon,15,11.5,3.8,67.1,1555.9,15.3
+192,UT Rio Grande Valley,Southland,14,4.2,11.0,68.4,1527.2,15.2
+193,Bowling Green,MAC,13,10.8,4.4,69.4,1508.6,15.2
+194,Buffalo,MAC,13,5.0,10.1,68.6,1467.3,15.1
+195,Rice,American,15,7.6,7.4,69.4,1590.8,15.0
 196,Campbell,CAA,15,13.3,1.7,68.1,1565.9,15.0
-197,Hofstra,CAA,14,6.7,8.2,65.7,1501.0,14.9
+197,Hofstra,CAA,14,6.7,8.2,65.8,1501.0,14.9
 198,Florida Gulf Coast,ASUN,16,8.4,6.4,68.1,1501.3,14.8
 199,East Tennessee State,SoCon,16,8.3,6.4,67.2,1584.4,14.7
-200,Radford,Big South,16,5.4,9.3,68.9,1487.9,14.7
+200,Radford,Big South,16,5.4,9.3,69.0,1487.9,14.7
 201,Queens University,ASUN,17,15.2,-0.6,70.6,1588.4,14.6
 202,Georgia State,Sun Belt,16,9.7,4.7,68.5,1455.8,14.4
 203,American University,Patriot,15,7.8,6.4,66.7,1503.0,14.3
-204,Cal State Bakersfield,Big West,12,3.1,10.8,70.5,1493.6,13.9
-205,Denver,WCC,16,9.3,4.6,66.8,1506.6,13.9
-206,Samford,SoCon,15,8.2,5.4,70.0,1539.6,13.7
-207,Tulane,American,15,6.9,6.7,69.1,1548.3,13.6
-208,Mercer,SoCon,16,6.6,6.9,71.1,1516.7,13.5
-209,Indiana State,MVC,15,5.4,8.1,69.0,1496.0,13.5
-210,Houston Christian,Southland,14,9.2,4.2,67.4,1480.2,13.4
-211,SIU Edwardsville,OVC,16,-2.9,15.9,67.9,1466.2,13.1
-212,Bradley,MVC,14,0.6,12.3,67.7,1482.1,12.9
-213,UMass Lowell,Am. East,16,4.8,8.0,68.8,1424.1,12.9
-214,Northern Colorado,Big Sky,14,7.5,5.4,69.9,1479.8,12.8
-215,Montana,Big Sky,13,1.6,10.9,67.9,1476.6,12.6
-216,UC Davis,Mountain West,14,0.7,11.9,70.3,1596.6,12.6
-217,Texas A&M-Corpus Christi,Southland,14,4.0,8.6,68.7,1537.5,12.5
-218,Elon,CAA,15,7.5,5.0,68.1,1454.5,12.5
-219,Portland,WCC,16,6.2,6.3,70.9,1533.1,12.5
-220,Bethune-Cookman,SWAC,14,4.8,7.5,69.7,1377.2,12.3
-221,Duquesne,A-10,15,7.2,5.1,67.6,1549.7,12.3
-222,Merrimack,Metro,14,4.4,7.9,64.8,1521.2,12.3
-223,Wofford,SoCon,16,10.0,2.1,67.9,1426.7,12.1
-224,Cornell,Ivy,14,7.8,4.4,71.3,1527.8,12.1
-225,Presbyterian,Big South,15,7.8,4.3,67.7,1468.9,12.0
-226,Longwood,Big South,16,7.6,4.3,71.0,1440.4,11.9
-227,Dartmouth,Ivy,14,6.8,5.0,69.5,1439.0,11.8
-228,Evansville,MVC,14,5.6,6.2,68.5,1502.7,11.7
-229,Lindenwood,OVC,16,0.4,11.3,71.6,1391.4,11.7
-230,Youngstown State,Horizon,15,5.0,6.6,69.7,1517.8,11.6
-231,Fresno State,Pac-12,15,6.0,5.2,69.4,1529.6,11.2
+204,Denver,WCC,16,9.3,4.6,66.8,1506.6,13.9
+205,Samford,SoCon,15,8.2,5.4,70.1,1539.6,13.7
+206,Tulane,American,15,6.9,6.7,69.2,1548.3,13.6
+207,Mercer,SoCon,16,6.6,6.9,71.2,1516.7,13.5
+208,Indiana State,MVC,15,5.4,8.1,69.1,1496.0,13.5
+209,Houston Christian,Southland,14,9.2,4.2,67.5,1480.2,13.4
+210,Cal State Bakersfield,Big West,13,2.6,10.5,70.5,1474.5,13.1
+211,Montana,Big Sky,14,2.0,11.1,68.0,1499.1,13.1
+212,SIU Edwardsville,OVC,16,-2.9,15.9,67.9,1466.2,13.1
+213,Bradley,MVC,14,0.6,12.3,67.7,1482.1,12.9
+214,UMass Lowell,Am. East,16,4.8,8.0,68.8,1424.1,12.9
+215,UC Davis,Mountain West,14,0.7,11.9,70.3,1596.6,12.6
+216,Texas A&M-Corpus Christi,Southland,14,4.0,8.6,68.8,1537.5,12.5
+217,Elon,CAA,15,7.5,5.0,68.1,1454.5,12.5
+218,Portland,WCC,16,6.2,6.3,70.9,1533.1,12.5
+219,Bethune-Cookman,SWAC,14,4.8,7.5,69.7,1377.2,12.3
+220,Northern Colorado,Big Sky,15,7.3,5.0,70.0,1457.2,12.3
+221,Duquesne,A-10,15,7.2,5.1,67.7,1549.7,12.3
+222,Merrimack,Metro,15,5.1,7.2,64.6,1540.4,12.2
+223,Wofford,SoCon,16,10.0,2.1,68.0,1426.7,12.1
+224,Presbyterian,Big South,15,7.8,4.3,67.7,1468.9,12.0
+225,Longwood,Big South,16,7.6,4.3,71.0,1440.4,11.9
+226,Dartmouth,Ivy,14,6.8,5.0,69.6,1439.0,11.8
+227,South Alabama,Sun Belt,16,7.8,4.0,67.0,1504.8,11.8
+228,Evansville,MVC,14,5.6,6.2,68.6,1502.7,11.7
+229,Lindenwood,OVC,16,0.4,11.3,71.7,1391.4,11.7
+230,Youngstown State,Horizon,15,5.0,6.6,69.8,1517.8,11.6
+231,Fresno State,Pac-12,15,6.0,5.2,69.5,1529.6,11.2
 232,Northwestern State,Southland,14,3.2,7.9,66.5,1481.1,11.2
-233,Northeastern,CAA,14,8.0,3.1,69.0,1463.1,11.1
-234,Abilene Christian,UAC,14,6.7,4.4,69.3,1499.6,11.1
-235,East Carolina,American,14,3.8,7.2,69.5,1429.9,11.1
-236,Howard,MEAC,16,2.5,8.5,69.9,1493.4,11.0
-237,South Alabama,Sun Belt,15,6.9,4.1,67.3,1481.3,11.0
-238,Harvard,Ivy,14,0.9,9.9,65.9,1469.2,10.8
-239,UC Riverside,Big West,12,-0.1,10.9,70.3,1416.6,10.8
-240,North Dakota State,Summit,18,10.2,0.6,68.5,1453.4,10.8
-241,Utah Tech,Big Sky,14,8.8,1.7,70.0,1529.4,10.6
-242,UT Arlington,UAC,14,5.7,4.6,69.5,1499.2,10.3
-243,Vermont,Am. East,16,10.2,0.1,65.1,1471.3,10.3
-244,South Dakota,Summit,17,5.4,4.9,69.1,1450.6,10.3
-245,Drexel,CAA,15,3.7,6.5,67.0,1527.4,10.3
-246,Green Bay,Horizon,15,5.7,4.4,66.8,1460.2,10.2
-247,Eastern Washington,Big Sky,14,4.1,6.0,69.9,1485.7,10.1
-248,Louisiana,Sun Belt,13,-2.6,12.5,65.6,1417.2,9.9
+233,East Carolina,American,14,3.8,7.2,69.6,1429.9,11.1
+234,Howard,MEAC,16,2.5,8.5,69.9,1493.4,11.0
+235,Cornell,Ivy,15,7.5,3.4,71.4,1518.8,10.9
+236,Harvard,Ivy,14,0.9,9.9,66.0,1469.2,10.8
+237,North Dakota State,Summit,18,10.2,0.6,68.5,1453.4,10.8
+238,UC Riverside,Big West,13,-1.3,11.6,70.5,1400.5,10.3
+239,Vermont,Am. East,16,10.2,0.1,65.1,1471.3,10.3
+240,South Dakota,Summit,17,5.4,4.9,69.2,1450.6,10.3
+241,Drexel,CAA,15,3.7,6.5,67.0,1527.4,10.3
+242,Eastern Washington,Big Sky,15,4.5,5.8,70.1,1498.0,10.2
+243,Abilene Christian,UAC,15,5.5,4.6,69.5,1470.4,10.2
+244,Green Bay,Horizon,15,5.7,4.4,66.9,1460.2,10.2
+245,Northeastern,CAA,15,8.1,2.0,69.1,1443.4,10.1
+246,Cal Poly,Big West,12,5.4,4.4,72.6,1501.2,9.8
+247,Utah Tech,Big Sky,15,8.5,1.2,70.1,1495.3,9.7
+248,Louisiana,Sun Belt,14,-2.3,12.0,65.7,1403.4,9.7
 249,Monmouth,CAA,15,-1.0,10.7,68.5,1439.6,9.6
-250,Austin Peay,UAC,15,-0.8,10.3,70.5,1456.6,9.5
-251,Coastal Carolina,Sun Belt,15,0.2,9.2,68.5,1563.5,9.4
-252,Iona,Metro,15,0.0,9.4,68.3,1449.0,9.4
-253,Troy,Sun Belt,15,8.3,1.1,67.9,1522.8,9.3
-254,Cal Poly,Big West,11,6.2,3.1,72.3,1485.0,9.3
-255,La Salle,A-10,15,6.2,3.0,67.9,1530.0,9.3
-256,Milwaukee,Horizon,15,7.4,1.9,68.3,1390.6,9.3
-257,IU Indianapolis,Horizon,15,7.0,2.2,71.5,1460.9,9.2
-258,Long Beach State,Big West,12,7.3,1.7,68.2,1470.2,9.0
-259,Ball State,MAC,13,0.1,8.7,67.4,1409.7,8.7
+250,Austin Peay,UAC,15,-0.8,10.4,70.5,1456.6,9.5
+251,Iona,Metro,15,0.0,9.4,68.3,1449.0,9.4
+252,Troy,Sun Belt,15,8.3,1.1,67.9,1522.8,9.3
+253,La Salle,A-10,15,6.2,3.0,68.0,1530.0,9.3
+254,Milwaukee,Horizon,15,7.4,1.9,68.4,1390.6,9.3
+255,IU Indianapolis,Horizon,15,7.0,2.2,71.6,1460.9,9.2
+256,UT Arlington,UAC,15,4.9,4.3,69.5,1451.4,9.2
+257,Long Beach State,Big West,13,6.2,2.9,68.1,1459.5,9.1
+258,Northern Arizona,Big Sky,15,6.5,2.3,66.9,1471.8,8.8
+259,Ball State,MAC,13,0.1,8.7,67.5,1409.7,8.7
 260,Lehigh,Patriot,14,1.5,7.2,69.3,1396.7,8.7
-261,Charleston Southern,Big South,16,4.6,3.6,71.2,1416.1,8.2
-262,Northern Kentucky,Horizon,15,1.1,6.9,70.6,1510.5,8.0
-263,Northern Arizona,Big Sky,14,6.3,1.6,66.9,1437.8,7.9
-264,Oakland,Horizon,15,8.4,-0.8,68.6,1454.7,7.7
-265,Tarleton State,UAC,15,-0.1,7.7,69.9,1519.7,7.5
-266,Fairfield,Metro,14,0.5,6.9,68.0,1526.4,7.4
-267,Lipscomb,ASUN,16,5.5,1.9,70.5,1374.5,7.4
-268,Brown,Ivy,15,-1.1,8.4,68.6,1443.6,7.3
-269,Missouri State,CUSA,12,0.1,7.2,67.1,1419.6,7.3
-270,Bellarmine,ASUN,17,8.4,-1.2,65.5,1470.5,7.2
-271,Jacksonville,ASUN,15,5.3,1.8,67.2,1381.3,7.2
-272,Little Rock,UAC,15,8.3,-1.2,68.6,1406.9,7.0
-273,Kansas City,Summit,17,5.8,1.2,68.3,1450.1,7.0
-274,Georgia Southern,Sun Belt,15,3.6,3.4,71.3,1410.0,6.9
-275,Air Force,Mountain West,14,6.2,0.7,70.9,1530.7,6.9
-276,UC San Diego,Big West,12,7.2,-0.4,68.5,1481.3,6.8
-277,UNC Asheville,Big South,16,3.9,2.9,68.2,1381.9,6.8
-278,California Baptist,Big West,12,3.3,3.3,67.4,1544.5,6.6
-279,UNC Greensboro,SoCon,15,5.4,1.2,67.9,1418.0,6.6
-280,Sacramento State,Big West,11,-1.2,7.7,71.2,1419.5,6.5
-281,Stetson,ASUN,16,7.0,-0.6,68.5,1362.2,6.4
-282,North Dakota,Summit,17,3.2,3.1,70.4,1482.0,6.3
-283,Morehead State,OVC,16,6.6,-0.3,67.0,1450.7,6.2
-284,Eastern Kentucky,UAC,14,2.6,3.6,71.3,1384.7,6.2
-285,Purdue Fort Wayne,Horizon,15,4.5,1.6,67.9,1412.2,6.1
-286,Winthrop,Big South,16,8.2,-2.1,72.7,1401.7,6.0
-287,North Florida,ASUN,16,2.7,3.3,72.5,1508.9,6.0
-288,North Carolina A&T,CAA,14,1.6,4.2,68.3,1447.2,5.8
-289,Southern Miss,Sun Belt,16,0.7,5.1,70.6,1398.3,5.8
-290,Central Michigan,MAC,13,2.2,3.6,69.2,1422.0,5.8
-291,Le Moyne,NEC,16,-0.5,6.2,70.0,1364.2,5.7
-292,Omaha,Summit,17,-1.7,7.3,69.1,1439.6,5.7
-293,Lafayette,Patriot,15,1.0,4.5,68.1,1326.9,5.5
-294,Army,Patriot,15,0.8,4.7,68.3,1377.4,5.5
-295,Southeast Missouri State,OVC,15,3.6,1.8,69.2,1416.9,5.3
-296,Marist,Metro,13,-6.3,11.6,66.4,1396.5,5.3
+261,Missouri State,CUSA,13,0.6,8.1,67.3,1466.8,8.7
+262,Coastal Carolina,Sun Belt,16,0.5,7.8,68.5,1526.8,8.4
+263,UC San Diego,Big West,13,8.2,0.2,68.9,1528.9,8.3
+264,Jacksonville,ASUN,16,5.6,2.7,67.2,1429.1,8.3
+265,Charleston Southern,Big South,16,4.6,3.6,71.2,1416.1,8.2
+266,Northern Kentucky,Horizon,15,1.1,6.9,70.7,1510.5,8.0
+267,Oakland,Horizon,15,8.4,-0.8,68.7,1454.7,7.7
+268,Lipscomb,ASUN,17,5.5,2.1,70.6,1402.1,7.6
+269,Tarleton State,UAC,15,-0.1,7.7,69.9,1519.7,7.5
+270,Fairfield,Metro,14,0.5,6.9,68.0,1526.4,7.4
+271,Brown,Ivy,15,-1.1,8.4,68.7,1443.6,7.3
+272,Bellarmine,ASUN,17,8.4,-1.2,65.6,1470.5,7.2
+273,Georgia Southern,Sun Belt,16,4.1,3.1,71.4,1423.8,7.1
+274,California Baptist,Big West,13,2.9,4.2,67.4,1523.5,7.1
+275,Little Rock,UAC,15,8.3,-1.2,68.7,1406.9,7.0
+276,Kansas City,Summit,17,5.8,1.2,68.3,1450.1,7.0
+277,Southeast Missouri State,OVC,16,4.7,2.2,69.2,1450.2,6.9
+278,Air Force,Mountain West,14,6.2,0.7,71.0,1530.7,6.9
+279,North Florida,ASUN,17,2.5,4.4,72.6,1538.2,6.8
+280,Winthrop,Big South,17,8.4,-1.8,72.7,1418.3,6.6
+281,UNC Greensboro,SoCon,15,5.4,1.2,68.0,1418.0,6.6
+282,Marist,Metro,14,-5.4,11.9,66.5,1415.1,6.6
+283,Stetson,ASUN,16,7.0,-0.6,68.5,1362.2,6.4
+284,North Dakota,Summit,17,3.2,3.1,70.4,1482.0,6.3
+285,Morehead State,OVC,16,6.6,-0.3,67.0,1450.7,6.2
+286,Purdue Fort Wayne,Horizon,15,4.5,1.6,67.9,1412.2,6.1
+287,Eastern Kentucky,UAC,15,1.6,4.4,71.5,1391.1,6.0
+288,UNC Asheville,Big South,17,3.5,2.5,68.2,1358.4,6.0
+289,North Carolina A&T,CAA,14,1.6,4.2,68.4,1447.2,5.8
+290,Southern Miss,Sun Belt,16,0.7,5.1,70.6,1398.3,5.8
+291,Central Michigan,MAC,13,2.2,3.6,69.3,1422.0,5.8
+292,Le Moyne,NEC,16,-0.5,6.2,70.0,1364.2,5.7
+293,Omaha,Summit,17,-1.7,7.4,69.1,1439.6,5.7
+294,Sacramento State,Big West,12,-1.8,7.3,71.1,1397.7,5.6
+295,Lafayette,Patriot,15,1.0,4.5,68.2,1326.9,5.5
+296,Army,Patriot,15,0.8,4.7,68.4,1377.4,5.5
 297,Fairleigh Dickinson,NEC,16,0.9,4.2,68.0,1451.8,5.2
 298,North Alabama,UAC,15,2.5,2.6,68.7,1442.3,5.1
 299,Stonehill,NEC,15,-5.1,9.8,67.8,1409.5,4.7
 300,Robert Morris,Horizon,15,-2.0,6.8,66.9,1405.2,4.7
-301,Southern Utah,Big Sky,14,3.0,1.5,70.1,1347.9,4.5
+301,Southern Utah,Big Sky,15,3.2,1.1,70.3,1335.6,4.4
 302,Grambling,SWAC,14,-0.3,4.6,68.8,1386.8,4.3
-303,Southern Indiana,OVC,15,-1.4,5.5,69.5,1327.5,4.1
-304,West Georgia,UAC,14,-0.9,4.7,70.7,1434.0,3.9
-305,VMI,SoCon,15,-0.9,4.7,69.3,1363.2,3.7
+303,Southern Indiana,OVC,16,-1.6,5.3,69.5,1310.9,3.8
+304,VMI,SoCon,15,-0.9,4.7,69.3,1363.2,3.7
+305,West Georgia,UAC,15,-1.2,4.7,70.8,1406.4,3.6
 306,Wagner,NEC,13,-3.7,7.2,67.0,1369.3,3.5
-307,SE Louisiana,Southland,15,0.2,3.3,67.3,1431.0,3.5
+307,SE Louisiana,Southland,15,0.2,3.3,67.4,1431.0,3.5
 308,Long Island University,NEC,15,-3.4,6.7,69.4,1356.9,3.3
-309,Quinnipiac,Metro,14,0.9,2.3,69.4,1438.3,3.3
-310,Navy,Patriot,15,-0.7,3.9,66.3,1398.8,3.2
-311,Idaho State,Big Sky,14,5.5,-2.6,68.1,1382.9,2.9
-312,East Texas A&M,Southland,14,0.5,2.3,69.3,1333.3,2.8
-313,Sacred Heart,Metro,14,5.6,-3.2,69.5,1383.1,2.3
+309,Navy,Patriot,15,-0.7,3.9,66.4,1398.8,3.2
+310,Sacred Heart,Metro,15,5.7,-2.6,69.7,1408.9,3.2
+311,Quinnipiac,Metro,15,0.9,2.2,69.2,1443.8,3.1
+312,Idaho State,Big Sky,14,5.5,-2.6,68.1,1382.9,2.9
+313,East Texas A&M,Southland,14,0.5,2.3,69.3,1333.3,2.8
 314,Southern,SWAC,14,2.7,-0.4,70.8,1333.0,2.3
 315,Nicholls,Southland,14,-2.4,4.4,69.3,1333.4,2.0
 316,Central Connecticut,NEC,14,-3.1,5.0,66.4,1403.4,1.9
-317,UL Monroe,Sun Belt,16,2.0,-0.1,69.5,1261.9,1.8
-318,Manhattan,Metro,14,2.2,-0.4,68.9,1458.8,1.8
-319,The Citadel,SoCon,15,-0.2,2.0,67.3,1354.9,1.8
-320,Bryant,Am. East,16,-2.8,4.5,67.9,1352.1,1.7
+317,Manhattan,Metro,15,2.9,-1.0,68.7,1439.6,1.8
+318,UL Monroe,Sun Belt,16,2.0,-0.1,69.6,1261.9,1.8
+319,The Citadel,SoCon,15,-0.2,2.0,67.4,1354.9,1.8
+320,Bryant,Am. East,16,-2.8,4.5,68.0,1352.1,1.7
 321,Incarnate Word,Southland,15,-1.9,3.6,67.6,1304.9,1.7
-322,New Hampshire,Am. East,16,-6.0,7.7,68.8,1338.1,1.7
-323,Saint Peter's,Metro,12,-5.3,6.9,65.9,1389.6,1.5
-324,Weber State,Big Sky,13,2.2,-0.8,70.7,1390.8,1.4
-325,Mercyhurst,NEC,16,-4.0,5.4,67.9,1428.9,1.4
-326,Hampton,CAA,14,-3.7,4.9,67.8,1382.1,1.2
-327,UTSA,American,14,1.7,-0.5,69.3,1391.1,1.2
-328,Prairie View A&M,SWAC,14,-1.4,2.2,70.1,1360.1,0.8
+322,Saint Peter's,Metro,13,-5.2,6.9,65.7,1384.1,1.7
+323,New Hampshire,Am. East,16,-6.0,7.7,68.8,1338.1,1.7
+324,Mercyhurst,NEC,16,-4.0,5.4,67.9,1428.9,1.4
+325,Hampton,CAA,14,-3.7,4.9,67.8,1382.1,1.2
+326,UTSA,American,14,1.7,-0.5,69.4,1391.1,1.2
+327,Prairie View A&M,SWAC,14,-1.4,2.2,70.1,1360.1,0.8
+328,Weber State,Big Sky,14,1.5,-1.0,70.8,1356.9,0.5
 329,New Orleans,Southland,14,1.1,-0.7,70.2,1325.4,0.4
 330,Bucknell,Patriot,15,-3.2,3.5,68.3,1361.4,0.3
 331,UMBC,Am. East,16,-6.8,7.1,69.3,1379.8,0.2
-332,Coppin State,MEAC,17,-5.3,5.2,68.0,1291.6,-0.1
-333,Alabama A&M,SWAC,14,-4.2,3.5,68.8,1365.4,-0.7
-334,South Carolina Upstate,Big South,15,-3.0,2.3,69.4,1354.6,-0.7
+332,South Carolina Upstate,Big South,16,-2.6,2.7,69.4,1378.1,0.1
+333,Coppin State,MEAC,17,-5.3,5.2,68.0,1291.6,-0.1
+334,Alabama A&M,SWAC,14,-4.2,3.5,68.9,1365.4,-0.7
 335,Mount St. Mary's,Metro,14,-6.0,5.0,68.8,1380.2,-1.1
-336,Eastern Illinois,OVC,15,-2.2,0.6,66.9,1315.1,-1.6
-337,New Haven,NEC,15,-9.1,7.5,66.7,1319.7,-1.6
-338,South Carolina State,MEAC,15,-5.9,4.2,69.5,1318.1,-1.7
-339,Western Illinois,OVC,16,-2.7,0.9,67.8,1276.2,-1.8
-340,Norfolk State,MEAC,18,-0.7,-1.1,68.5,1268.4,-1.8
+336,New Haven,NEC,15,-9.1,7.5,66.8,1319.7,-1.6
+337,South Carolina State,MEAC,15,-5.9,4.2,69.5,1318.1,-1.7
+338,Western Illinois,OVC,16,-2.7,0.9,67.8,1276.2,-1.8
+339,Norfolk State,MEAC,18,-0.7,-1.1,68.6,1268.4,-1.8
+340,West Florida,ASUN,17,-1.2,-0.6,68.6,1244.0,-1.8
 341,Detroit Mercy,Horizon,12,0.4,-2.3,69.0,1379.7,-1.9
-342,West Florida,ASUN,16,-0.5,-1.5,68.4,1250.3,-2.0
-343,Cleveland State,Horizon,14,1.6,-3.6,69.0,1368.6,-2.1
-344,Maine,Am. East,16,-8.5,6.4,67.4,1265.5,-2.1
-345,Niagara,Metro,13,0.4,-2.5,67.6,1362.4,-2.2
-346,North Carolina Central,MEAC,16,-3.8,1.6,68.6,1230.6,-2.2
-347,Binghamton,Am. East,15,-2.6,-0.3,67.4,1382.7,-2.8
-348,Jackson State,SWAC,14,-7.4,4.0,70.0,1310.0,-3.4
-349,Gardner-Webb,Big South,15,-1.8,-1.9,68.2,1275.1,-3.7
-350,Delaware State,MEAC,15,-5.2,1.2,68.5,1319.5,-4.0
-351,UAlbany,Am. East,16,-5.3,1.1,69.1,1254.1,-4.2
+342,Cleveland State,Horizon,14,1.6,-3.6,69.0,1368.6,-2.1
+343,Maine,Am. East,16,-8.5,6.4,67.4,1265.5,-2.1
+344,North Carolina Central,MEAC,16,-3.8,1.6,68.6,1230.6,-2.2
+345,Binghamton,Am. East,15,-2.6,-0.3,67.4,1382.7,-2.8
+346,Niagara,Metro,14,-0.3,-2.7,67.8,1336.6,-3.0
+347,Eastern Illinois,OVC,16,-2.6,-0.6,66.9,1281.8,-3.2
+348,Jackson State,SWAC,14,-7.4,4.0,70.1,1310.0,-3.4
+349,Delaware State,MEAC,15,-5.2,1.2,68.5,1319.5,-4.0
+350,UAlbany,Am. East,16,-5.3,1.1,69.1,1254.1,-4.2
+351,Gardner-Webb,Big South,16,-2.2,-2.1,68.3,1258.5,-4.4
 352,Holy Cross,Patriot,15,-7.9,3.4,68.7,1224.4,-4.5
 353,Chicago State,NEC,16,-2.4,-2.3,66.1,1373.2,-4.7
 354,Loyola Maryland,Patriot,14,-6.3,1.5,68.7,1325.0,-4.9
 355,Texas Southern,SWAC,14,-4.9,-0.3,71.5,1297.0,-5.2
 356,NJIT,Am. East,16,-9.1,3.1,69.1,1319.2,-5.9
-357,St. Francis (PA),NEC,31,-2.2,-4.0,69.6,1171.6,-6.2
+357,St. Francis (PA),NEC,31,-2.2,-4.0,69.7,1171.6,-6.2
 358,St. Francis Brooklyn,NEC,30,-7.3,0.7,68.0,1269.4,-6.6
 359,Mississippi Valley State,SWAC,14,-6.2,-0.7,68.1,1115.9,-6.9
-360,Rider,Metro,14,-5.3,-4.6,67.1,1279.0,-9.8
-361,Morgan State,MEAC,15,-8.8,-1.6,71.2,1224.4,-10.4
-362,Alabama State,SWAC,15,-7.7,-3.3,68.5,1283.5,-11.0
-363,Canisius,Metro,14,-7.6,-3.8,67.5,1265.3,-11.3
+360,Rider,Metro,14,-5.3,-4.6,67.2,1279.0,-9.8
+361,Morgan State,MEAC,15,-8.8,-1.6,71.3,1224.4,-10.4
+362,Alabama State,SWAC,15,-7.7,-3.3,68.6,1283.5,-11.0
+363,Canisius,Metro,15,-7.9,-4.6,67.6,1246.8,-12.5
 364,Alcorn State,SWAC,14,-8.4,-6.3,70.2,1193.4,-14.7
-365,Maryland Eastern Shore,MEAC,17,-13.9,-1.2,65.6,1152.2,-15.2
-366,Savannah State,MEAC,31,-6.6,-8.9,76.2,1182.1,-15.5
+365,Maryland Eastern Shore,MEAC,17,-13.9,-1.2,65.7,1152.2,-15.2
+366,Savannah State,MEAC,31,-6.6,-8.9,76.3,1182.1,-15.5
 367,Florida A&M,SWAC,14,-14.3,-4.8,69.2,1138.1,-19.1
 368,Arkansas-Pine Bluff,SWAC,14,-11.1,-8.7,70.9,1219.2,-19.8
